@@ -1,0 +1,3 @@
+# Crip Angular Grid-url
+
+Crip Angular Grid-url is plugin to extend functionality of grid module. When you add new filter or change page in grid, all changes immediately appears in browser address bar and it is two-way-binding. If you use back button in browser, it will bring you to previous state of grid. This plugin allows easily share url without loosing data from filters, ordering and pagination.
